@@ -1,0 +1,740 @@
+{
+  "generatedAt": 1784615342041,
+  "day": 2,
+  "lastTick": 1784615342032,
+  "summary": {
+    "totalRevenue": 14798.5,
+    "totalProfit": 7224.040000000013,
+    "cash": 6140.684001000003,
+    "totalOrders": 35723,
+    "totalCustomers": 25790,
+    "growthRate": 58.07465061460943,
+    "margin": 48.81602865155261,
+    "bestSeller": {
+      "name": "Steam Account Random",
+      "sold": 2597
+    }
+  },
+  "finance": {
+    "cash": 6140.684001000003,
+    "totalRevenue": 14798.5,
+    "totalProfit": 7224.040000000013,
+    "margin": 48.81602865155261,
+    "partners": [
+      {
+        "name": "Kinguin",
+        "status": "Partnered",
+        "since": 1784501571294
+      },
+      {
+        "name": "Eneba",
+        "status": "Partnered",
+        "since": 1784501571294
+      },
+      {
+        "name": "G2A Marketplace",
+        "status": "Partnered",
+        "since": 1784501571294
+      },
+      {
+        "name": "Solatus",
+        "status": "Partnered",
+        "since": 1784502266543
+      },
+      {
+        "name": "DLGamer",
+        "status": "Partnered",
+        "since": 1784503532169
+      },
+      {
+        "name": "HRK Game",
+        "status": "Negotiating",
+        "since": 1784521679548
+      },
+      {
+        "name": "Instant P28",
+        "status": "Partnered",
+        "since": 1784522945434
+      }
+    ]
+  },
+  "sales": {
+    "totalRevenue": 14798.5,
+    "totalOrders": 35723,
+    "avgOrderValue": 0.41425692131120007,
+    "byProduct": [
+      {
+        "name": "GTA5 CHEAT : Pentagon",
+        "sold": 2582,
+        "revenue": 19365
+      },
+      {
+        "name": "Steam Point : 10000",
+        "sold": 2297,
+        "revenue": 3445.5
+      },
+      {
+        "name": "Steam Point : 50000",
+        "sold": 2136,
+        "revenue": 9612
+      },
+      {
+        "name": "Steam Point : 100000",
+        "sold": 2285,
+        "revenue": 19422.5
+      },
+      {
+        "name": "Steam Account Random",
+        "sold": 2597,
+        "revenue": 9089.5
+      },
+      {
+        "name": "Epic Games Account",
+        "sold": 2374,
+        "revenue": 17805
+      },
+      {
+        "name": "Steam Account",
+        "sold": 2384,
+        "revenue": 15496
+      },
+      {
+        "name": "GTA6 Premium Keys",
+        "sold": 855,
+        "revenue": 29925
+      }
+    ]
+  },
+  "profit": {
+    "totalProfit": 7224.040000000013,
+    "margin": 48.81602865155261,
+    "growthRate": 58.07465061460943,
+    "profitToCashRatio": 117.64226914825102,
+    "history": [
+      {
+        "time": 1784523003776,
+        "profit": 1
+      },
+      {
+        "time": 1784524165931,
+        "profit": 25924201
+      },
+      {
+        "time": 1784524800249,
+        "profit": 209207101
+      },
+      {
+        "time": 1784524990160,
+        "profit": 295124451
+      },
+      {
+        "time": 1784526034956,
+        "profit": 380267301
+      },
+      {
+        "time": 1784527462918,
+        "profit": 504725701
+      },
+      {
+        "time": 1784528108563,
+        "profit": 645413201
+      },
+      {
+        "time": 1784529888991,
+        "profit": 684917301
+      },
+      {
+        "time": 1784530617218,
+        "profit": 715316851
+      },
+      {
+        "time": 1784531789557,
+        "profit": 757066301
+      },
+      {
+        "time": 1784533473961,
+        "profit": 815410801
+      },
+      {
+        "time": 1784534627599,
+        "profit": 895186501
+      },
+      {
+        "time": 1784535999808,
+        "profit": 916898851
+      },
+      {
+        "time": 1784536944240,
+        "profit": 980034301
+      },
+      {
+        "time": 1784537532362,
+        "profit": 1087733351
+      },
+      {
+        "time": 1784537752163,
+        "profit": 1206776551
+      },
+      {
+        "time": 1784538968380,
+        "profit": 1325812451
+      },
+      {
+        "time": 1784539895408,
+        "profit": 1462205451
+      },
+      {
+        "time": 1784540697645,
+        "profit": 1593450501
+      },
+      {
+        "time": 1784542415062,
+        "profit": 1743411051
+      },
+      {
+        "time": 1784543055737,
+        "profit": 1802852751
+      },
+      {
+        "time": 1784543555358,
+        "profit": 1959980851
+      },
+      {
+        "time": 1784544105998,
+        "profit": 2057472151
+      },
+      {
+        "time": 1784544569756,
+        "profit": 2148961701
+      },
+      {
+        "time": 1784545169404,
+        "profit": 100000000
+      },
+      {
+        "time": 1784546025446,
+        "profit": 146472500
+      },
+      {
+        "time": 1784547121078,
+        "profit": 142400285
+      },
+      {
+        "time": 1784547339136,
+        "profit": 142401576.55
+      },
+      {
+        "time": 1784547478183,
+        "profit": 142402325.26
+      },
+      {
+        "time": 1784547553063,
+        "profit": 273.63
+      },
+      {
+        "time": 1784547759589,
+        "profit": 751.2099999999998
+      },
+      {
+        "time": 1784548006150,
+        "profit": 996.1299999999999
+      },
+      {
+        "time": 1784550406650,
+        "profit": 1124.6999999999996
+      },
+      {
+        "time": 1784553133255,
+        "profit": 1290.8799999999997
+      },
+      {
+        "time": 1784555838769,
+        "profit": 1312.3599999999997
+      },
+      {
+        "time": 1784558740547,
+        "profit": 1694.5499999999995
+      },
+      {
+        "time": 1784561599638,
+        "profit": 1890.3199999999995
+      },
+      {
+        "time": 1784564123842,
+        "profit": 2129.739999999999
+      },
+      {
+        "time": 1784566799813,
+        "profit": 2420.65
+      },
+      {
+        "time": 1784569658032,
+        "profit": 2872.7800000000007
+      },
+      {
+        "time": 1784572472647,
+        "profit": 2958.7800000000007
+      },
+      {
+        "time": 1784574922809,
+        "profit": 3530.7400000000016
+      },
+      {
+        "time": 1784577728481,
+        "profit": 3611.320000000002
+      },
+      {
+        "time": 1784580130517,
+        "profit": 3694.090000000002
+      },
+      {
+        "time": 1784583028671,
+        "profit": 3759.7900000000022
+      },
+      {
+        "time": 1784585502629,
+        "profit": 4114.970000000003
+      },
+      {
+        "time": 1784588206871,
+        "profit": 4744.090000000004
+      },
+      {
+        "time": 1784590923572,
+        "profit": 4879.280000000005
+      },
+      {
+        "time": 1784593352412,
+        "profit": 5033.0900000000065
+      },
+      {
+        "time": 1784596133104,
+        "profit": 5422.330000000007
+      },
+      {
+        "time": 1784598694491,
+        "profit": 5848.220000000008
+      },
+      {
+        "time": 1784601476624,
+        "profit": 6155.160000000011
+      },
+      {
+        "time": 1784604192152,
+        "profit": 6459.630000000011
+      },
+      {
+        "time": 1784606820759,
+        "profit": 6631.660000000013
+      },
+      {
+        "time": 1784609765284,
+        "profit": 6685.560000000012
+      },
+      {
+        "time": 1784612173773,
+        "profit": 7033.310000000013
+      },
+      {
+        "time": 1784613251046,
+        "profit": 7071.560000000013
+      },
+      {
+        "time": 1784613960325,
+        "profit": 7101.970000000013
+      },
+      {
+        "time": 1784614403334,
+        "profit": 7128.570000000013
+      },
+      {
+        "time": 1784615342032,
+        "profit": 7224.040000000013
+      }
+    ]
+  },
+  "compare": {
+    "todaySoFar": {
+      "revenue": 6214.5,
+      "profit": 3109.0700000000097,
+      "orders": 311,
+      "customers": 45
+    },
+    "yesterday": {
+      "day": 1,
+      "revenue": 8584,
+      "profit": 4114.970000000003,
+      "orders": 35412,
+      "customers": 25745
+    },
+    "thisWeek": {
+      "revenue": 14798.5,
+      "profit": 7224.040000000013,
+      "orders": 35723,
+      "customers": 25790
+    },
+    "lastWeek": {
+      "revenue": 0,
+      "profit": 0,
+      "orders": 0,
+      "customers": 0
+    },
+    "thisMonth": {
+      "month": "NaN-NaN",
+      "revenue": 8584,
+      "profit": 4114.970000000003,
+      "orders": 35412,
+      "customers": 25745
+    },
+    "lastMonth": {
+      "month": "2026-07",
+      "revenue": 6214.5,
+      "profit": 3109.0700000000097,
+      "orders": 311,
+      "customers": 45
+    },
+    "monthlySeries": [
+      {
+        "month": "2026-07",
+        "revenue": 6214.5,
+        "profit": 3109.0700000000097,
+        "orders": 311,
+        "customers": 45
+      },
+      {
+        "month": "NaN-NaN",
+        "revenue": 8584,
+        "profit": 4114.970000000003,
+        "orders": 35412,
+        "customers": 25745
+      }
+    ]
+  },
+  "inventory": [
+    {
+      "name": "GTA5 CHEAT : Pentagon",
+      "unit": "pcs",
+      "stock": 214,
+      "sold": 2582
+    },
+    {
+      "name": "Steam Point : 10000",
+      "unit": "pcs",
+      "stock": 2020,
+      "sold": 2297
+    },
+    {
+      "name": "Steam Point : 50000",
+      "unit": "pcs",
+      "stock": 814,
+      "sold": 2136
+    },
+    {
+      "name": "Steam Point : 100000",
+      "unit": "pcs",
+      "stock": 591,
+      "sold": 2285
+    },
+    {
+      "name": "Steam Account Random",
+      "unit": "pcs",
+      "stock": 827,
+      "sold": 2597
+    },
+    {
+      "name": "Epic Games Account",
+      "unit": "pcs",
+      "stock": 359,
+      "sold": 2374
+    },
+    {
+      "name": "Steam Account",
+      "unit": "pcs",
+      "stock": 310,
+      "sold": 2384
+    },
+    {
+      "name": "GTA6 Premium Keys",
+      "unit": "pcs",
+      "stock": 343,
+      "sold": 855
+    }
+  ],
+  "storage": {
+    "used": 112.41,
+    "capacity": 550000,
+    "percent": 0.020438181818181817
+  },
+  "products": [
+    {
+      "name": "GTA5 CHEAT : Pentagon",
+      "price": 7.5,
+      "cost": 6.5,
+      "stock": 214,
+      "unit": "pcs"
+    },
+    {
+      "name": "Steam Point : 10000",
+      "price": 1.5,
+      "cost": 0.95,
+      "stock": 2020,
+      "unit": "pcs"
+    },
+    {
+      "name": "Steam Point : 50000",
+      "price": 4.5,
+      "cost": 2.75,
+      "stock": 814,
+      "unit": "pcs"
+    },
+    {
+      "name": "Steam Point : 100000",
+      "price": 8.5,
+      "cost": 4.99,
+      "stock": 591,
+      "unit": "pcs"
+    },
+    {
+      "name": "Steam Account Random",
+      "price": 3.5,
+      "cost": 1.75,
+      "stock": 827,
+      "unit": "pcs"
+    },
+    {
+      "name": "Epic Games Account",
+      "price": 7.5,
+      "cost": 5.25,
+      "stock": 359,
+      "unit": "pcs"
+    },
+    {
+      "name": "Steam Account",
+      "price": 6.5,
+      "cost": 3.95,
+      "stock": 310,
+      "unit": "pcs"
+    },
+    {
+      "name": "GTA6 Premium Keys",
+      "price": 35,
+      "cost": 10.5,
+      "stock": 343,
+      "unit": "pcs"
+    }
+  ],
+  "customers": {
+    "total": 25790,
+    "totalOrders": 35723,
+    "recent": [
+      "mqi************",
+      "at*************",
+      "f************",
+      "y****",
+      "n**************",
+      "z************",
+      "bvr**********",
+      "b****"
+    ]
+  },
+  "orders": [
+    {
+      "id": 35723,
+      "time": 1784615342032,
+      "customer": "mqi************",
+      "productName": "Steam Point : 100000",
+      "qty": 3,
+      "total": 25.5
+    },
+    {
+      "id": 35722,
+      "time": 1784615342032,
+      "customer": "at*************",
+      "productName": "GTA6 Premium Keys",
+      "qty": 2,
+      "total": 70
+    },
+    {
+      "id": 35721,
+      "time": 1784615342032,
+      "customer": "f************",
+      "productName": "GTA5 CHEAT : Pentagon",
+      "qty": 2,
+      "total": 15
+    },
+    {
+      "id": 35720,
+      "time": 1784615342032,
+      "customer": "y****",
+      "productName": "Steam Point : 100000",
+      "qty": 1,
+      "total": 8.5
+    },
+    {
+      "id": 35719,
+      "time": 1784615342032,
+      "customer": "n**************",
+      "productName": "Steam Account Random",
+      "qty": 3,
+      "total": 10.5
+    },
+    {
+      "id": 35718,
+      "time": 1784615342032,
+      "customer": "z************",
+      "productName": "Steam Point : 100000",
+      "qty": 3,
+      "total": 25.5
+    },
+    {
+      "id": 35717,
+      "time": 1784615342032,
+      "customer": "bvr**********",
+      "productName": "Epic Games Account",
+      "qty": 2,
+      "total": 15
+    },
+    {
+      "id": 35716,
+      "time": 1784615342032,
+      "customer": "b****",
+      "productName": "Epic Games Account",
+      "qty": 3,
+      "total": 22.5
+    },
+    {
+      "id": 35715,
+      "time": 1784615342032,
+      "customer": "cla**********",
+      "productName": "Steam Account Random",
+      "qty": 1,
+      "total": 3.5
+    },
+    {
+      "id": 35714,
+      "time": 1784615342032,
+      "customer": "o*********",
+      "productName": "Steam Point : 10000",
+      "qty": 3,
+      "total": 4.5
+    },
+    {
+      "id": 35713,
+      "time": 1784614403334,
+      "customer": "e************",
+      "productName": "GTA6 Premium Keys",
+      "qty": 1,
+      "total": 35
+    },
+    {
+      "id": 35712,
+      "time": 1784614403334,
+      "customer": "ezi**********",
+      "productName": "GTA5 CHEAT : Pentagon",
+      "qty": 1,
+      "total": 7.5
+    },
+    {
+      "id": 35711,
+      "time": 1784614403333,
+      "customer": "slw**********",
+      "productName": "Steam Point : 10000",
+      "qty": 2,
+      "total": 3
+    },
+    {
+      "id": 35710,
+      "time": 1784613960325,
+      "customer": "cp*************",
+      "productName": "Steam Point : 10000",
+      "qty": 2,
+      "total": 3
+    },
+    {
+      "id": 35709,
+      "time": 1784613960325,
+      "customer": "z*************",
+      "productName": "Epic Games Account",
+      "qty": 3,
+      "total": 22.5
+    },
+    {
+      "id": 35708,
+      "time": 1784613960325,
+      "customer": "z********",
+      "productName": "Steam Point : 10000",
+      "qty": 3,
+      "total": 4.5
+    },
+    {
+      "id": 35707,
+      "time": 1784613960325,
+      "customer": "s*********",
+      "productName": "Steam Point : 100000",
+      "qty": 1,
+      "total": 8.5
+    },
+    {
+      "id": 35706,
+      "time": 1784613960325,
+      "customer": "kbf****",
+      "productName": "GTA5 CHEAT : Pentagon",
+      "qty": 3,
+      "total": 22.5
+    },
+    {
+      "id": 35705,
+      "time": 1784613960325,
+      "customer": "ecn************",
+      "productName": "Epic Games Account",
+      "qty": 3,
+      "total": 22.5
+    },
+    {
+      "id": 35704,
+      "time": 1784613960325,
+      "customer": "pow***",
+      "productName": "Steam Account",
+      "qty": 3,
+      "total": 19.5
+    }
+  ],
+  "report": {
+    "totalRevenue": 14798.5,
+    "totalProfit": 7224.040000000013,
+    "margin": 48.81602865155261,
+    "cash": 6140.684001000003,
+    "totalCustomers": 25790,
+    "totalOrders": 35723,
+    "partners": 7,
+    "growthRate": 58.07465061460943
+  },
+  "stats": {
+    "day": 2,
+    "totalOrders": 35723,
+    "totalCustomers": 25790,
+    "bestSeller": "Steam Account Random",
+    "growthRate": 58.07465061460943,
+    "storagePercent": 0.020438181818181817
+  },
+  "status": {
+    "day": 2,
+    "cash": 6140.684001000003,
+    "growthRate": 58.07465061460943
+  },
+  "stakes": {
+    "list": [
+      {
+        "userId": "840484450058895360",
+        "percent": 60.5
+      },
+      {
+        "userId": "1455037432956452961",
+        "percent": 39.5
+      }
+    ],
+    "totalStaked": 100,
+    "totalProfit": 7224.040000000013
+  },
+  "reminders": []
+}
